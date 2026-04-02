@@ -1,0 +1,12 @@
+# Vivado generated directories and files to ignore
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.jou
+*.log
+*.str
+*.zip
+.Xil/
